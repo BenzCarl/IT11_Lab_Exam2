@@ -1,0 +1,78 @@
+body {
+    font-family: 'Roboto', Arial, Sans-Serif; /* Optional: added Google Font */
+}
+
+/* Clearfix utility */
+.clearfix:before, .clearfix:after {
+    content: "";
+    display: table;
+}
+.clearfix:after {
+    clear: both;
+}
+
+/* Link styles */
+a {
+    color: #0067ab;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* Form container styling */
+.form {
+    width: 220px; /* Adjusted to fit inputs */
+    margin: 0 auto;
+}
+
+/* Input fields styling */
+input[type='text'], input[type='email'], input[type='password'] {
+    width: 100%; /* Full width for consistency */
+    border-radius: 2px;
+    border: 1px solid #CCC;
+    padding: 10px;
+    color: #333;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Input focus styling */
+input[type='text']:focus, input[type='email']:focus, input[type='password']:focus {
+    border-color: #66afe9;
+    box-shadow: 0 0 5px rgba(102, 175, 233, 0.6);
+}
+
+/* Submit button styling */
+input[type='submit'] {
+    padding: 10px 25px 8px;
+    color: #fff;
+    background-color: #e7d03a;
+    text-shadow: rgba(231,208,58,0.24) 0 1px 0;
+    font-size: 16px;
+    box-shadow: rgba(231,208,58,0.24) 0 2px 0 0 inset, #fff 0 1px 0 0;
+    border: 1px solid #e7d03a; 
+    border-radius: 2px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+input[type='submit']:hover {
+    background-color: #f0df74;
+}
+
+/* Error message styling */
+.error {
+    color: red;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 480px) {
+    .form {
+        width: 90%;
+    }
+    input[type='text'], input[type='email'], input[type='password'], input[type='submit'] {
+        width: 100%;
+    }
+}
